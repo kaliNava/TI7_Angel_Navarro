@@ -1,0 +1,14 @@
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\obj\Debug\AppPaisesAPI.csproj.AssemblyReference.cache
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\obj\Debug\AppPaisesAPI.Properties.Resources.resources
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\obj\Debug\AppPaisesAPI.csproj.GenerateResource.cache
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\obj\Debug\AppPaisesAPI.csproj.CoreCompileInputs.cache
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\bin\Debug\AppPaisesAPI.exe.config
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\bin\Debug\AppPaisesAPI.exe
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\bin\Debug\AppPaisesAPI.pdb
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\bin\Debug\Newtonsoft.Json.dll
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\bin\Debug\Newtonsoft.Json.xml
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\obj\Debug\AppPaisesAPI.frm1.resources
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\obj\Debug\AppPaise.F8116718.Up2Date
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\obj\Debug\AppPaisesAPI.exe
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\obj\Debug\AppPaisesAPI.pdb
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\PROYECTO FINAL VISUAL\AppPaisesAPI\AppPaisesAPI\obj\Debug\AppPaisesAPI.exe.config
